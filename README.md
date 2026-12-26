@@ -4,7 +4,7 @@ Open the links of a note in the Stainless browser.
 
 This is an optional [Denote](https://github.com/denote-io/denote) plugin. It is
 being built: this version only sets up the package. The plan for the first
-implementation pass is in the open pull request.
+version is in [docs/plan.md](docs/plan.md).
 
 ## Development
 
