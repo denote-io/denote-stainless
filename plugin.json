@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "denote.stainless",
+  "name": "Stainless",
+  "version": "0.1.0",
+  "description": "Open the links of a note in the Stainless browser.",
+  "publisher": {
+    "name": "Denote",
+    "url": "https://github.com/denote-io/denote-stainless"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/denote-io/denote-stainless",
+  "icon": "icon.svg",
+  "category": "productivity",
+  "compatibility": {
+    "apiVersion": 1,
+    "minimumDenoteVersion": "1.1.14",
+    "maximumDenoteVersion": "2.0.0"
+  },
+  "permissions": [],
+  "entrypoint": "dist/index.js",
+  "documentation": "guide.md"
+}
